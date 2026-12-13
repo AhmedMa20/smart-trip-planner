@@ -1,0 +1,13 @@
+{
+  "auditDate": "2026-12-13T21:12:52.014Z",
+  "page": "http://localhost:5173/?axe=1",
+  "tool": "axe-core",
+  "summary": {
+    "violations": 0,
+    "passes": 23,
+    "incomplete": 2,
+    "critical": 0,
+    "serious": 0
+  },
+  "violations": []
+}
